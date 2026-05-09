@@ -87,4 +87,4 @@ Nostra represents a practical frontend e-commerce project that combines design, 
 
 Author
 
-Developed by Rishi Vinayagapperumal
+Developed by  Vinayagapperumal G
